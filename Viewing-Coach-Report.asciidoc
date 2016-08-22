@@ -1,4 +1,6 @@
-**Problem 1:** Visualizing and sharing output of webcoach report after running it via NPM / Docker: 
+**Problem 1:** Visualizing and sharing output of webcoach report after running it via NPM / Docker via cmd: 
+$ webcoach https://www.tiaa.org/ --browser "chrome" --format "json" --details --description
+
 *  a) unix2dos - garbled numbers when viewing in wintel
 *  b) quick awk script - still garbled
 
