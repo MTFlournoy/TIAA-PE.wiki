@@ -1,4 +1,4 @@
-**Problem 1:** Visualizing and sharing output of webcoach report after running it via NPM / Docker via cmd: 
+**Problem 1:** Visualizing and sharing output of webcoach report after running it via NPM / Docker via cmd (outside of pagespeed.io and pre-4.0 release): 
 $ webcoach https://www.tiaa.org/ --browser "chrome" --format "json" --details --description
 
 *  a) unix2dos - garbled numbers when viewing in wintel
@@ -9,5 +9,5 @@ $ webcoach https://www.tiaa.org/ --browser "chrome" --format "json" --details --
 d) http://codebeautify.org/jsonviewer# - can save, share, HTML, CSV, XML, etc. (Don't care for HTML output)... 
 
 
-* d) TODO: From http://www.json2html.com/ - pull in NPM/github and run template/transform in http://www.TIAAgility.com Single-Page-Application (SPA) No-server Lambda function via AWS, allowing initiation and viewing via HTTP. 
+e) Pagespeed.io 4.x (alpha) incorporates a more user-friendly HTML coach report - run per instructions (i.e. marcflournoy$ bin/sitespeed.js https://www.tiaa.org)  
 
